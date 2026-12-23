@@ -1,0 +1,18 @@
+{
+  "APP1.mod_title": "旧日遗物与卡牌",
+  "APP1-BOSS_RELICS.title": "Boss 遗物",
+  "APP1-BOSS_RELIC_CHOICE_MODE.title": "Boss 遗物模式",
+  "APP1-BOSS_RELIC_CHOICE_MODE.hover.desc": "开启：前两层 Boss 掉落三件遗物并三选一。关闭：单件掉落。",
+  
+  "APP1-ENABLE_CUSTOM_CARDS.title": "启用自定义卡牌",
+  "APP1-ENABLE_CUSTOM_CARDS.hover.desc": "勾选后，Cards 目录中的模组卡牌会进入奖励、商店和图鉴。取消后这些卡牌不再出现。",
+
+  "APP1-SKIP_NON_NEOW_ANCIENTS.title": "跳过二层三层先古奖励",
+  "APP1-SKIP_NON_NEOW_ANCIENTS.hover.desc": "开启后，涅奥以外的先古之民只保留继续，不提供遗物。",
+
+  "APP1-CARD_MULTIPLAYER_BALANCE.title": "卡牌多人平衡性调整",
+  "APP1-CARD_MULTIPLAYER_BALANCE.hover.desc": "开启后，来自本模组的部分卡牌会被重做。",
+
+  "APP1-DISABLE_VANILLA_CARDS.title": "去除二代原版卡牌",
+  "APP1-DISABLE_VANILLA_CARDS.hover.desc": "开启后，部分原版卡牌将会被从游戏中移除。"
+}

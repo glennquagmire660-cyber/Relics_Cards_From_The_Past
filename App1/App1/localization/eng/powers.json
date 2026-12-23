@@ -1,0 +1,33 @@
+{
+  "APP1-EVOLVE_POWER.title": "Evolve",
+  "APP1-EVOLVE_POWER.description": "Whenever you draw a Status card, draw 1 card.",
+  "APP1-EVOLVE_POWER.smartDescription": "Whenever you draw a Status card, draw 1 card.",
+
+  "APP1-FIRE_BREATHING_POWER.title": "Fire Breathing",
+  "APP1-FIRE_BREATHING_POWER.description": "Whenever you draw a Status or Curse card,deal damage to ALL enemies.",
+  "APP1-FIRE_BREATHING_POWER.smartDescription": "Whenever you draw a Status or Curse card,deal damage to ALL enemies.",
+
+  "APP1-SELF_REPAIR_POWER.title": "Self Repair",
+  "APP1-SELF_REPAIR_POWER.description": "At the end of combat, heal {Amount} HP.",
+  "APP1-SELF_REPAIR_POWER.smartDescription": "At the end of combat, heal {Amount} HP.",
+
+  "APP1-BRUTALITY_POWER.title": "Brutality",
+  "APP1-BRUTALITY_POWER.description": "  At the start of your turn, lose 1 HP and draw 1 card.",
+  "APP1-BRUTALITY_POWER.smartDescription": "  At the start of your turn, lose 1 HP and draw 1 card.",
+  
+  "APP1-TERROR_POWER.title": "Terror",
+  "APP1-TERROR_POWER.description": "At the start of its turn, gains 1 Vulnerable.",
+  "APP1-TERROR_POWER.smartDescription": "At the start of its turn, gains [blue]1[/blue] Vulnerable.",
+
+  "APP1-CORPSE_EXPLOSION_POWER.title": "Corpse Explosion",
+  "APP1-CORPSE_EXPLOSION_POWER.description": "When this creature dies, deal damage equal to its Max HP to ALL enemies.",
+  "APP1-CORPSE_EXPLOSION_POWER.smartDescription": "When this creature dies, deal damage equal to its Max HP to ALL enemies.",
+
+  "APP1-METALLICIZE_POWER.title": "Metallicize",
+  "APP1-METALLICIZE_POWER.description": "At the end of your turn, gain {Amount} Block.",
+  "APP1-METALLICIZE_POWER.smartDescription": "At the end of your turn, gain {Amount} Block.",
+
+  "APP1-MAGNETISM_POWER.title": "Magnetism",
+  "APP1-MAGNETISM_POWER.description": "At the start of your turn, add {Amount} random Colorless card(s) to your hand.",
+  "APP1-MAGNETISM_POWER.smartDescription": "At the start of your turn, add {Amount} random Colorless card(s) to your hand."
+}

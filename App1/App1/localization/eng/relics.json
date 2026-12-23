@@ -1,0 +1,198 @@
+{
+  "APP1-COFFEE_DRIPPER_RELIC.title": "Coffee Dripper",
+  "APP1-COFFEE_DRIPPER_RELIC.description": "Gain {Energy} Energy at the start of each turn. You can no longer Rest at Rest Sites.",
+  "APP1-COFFEE_DRIPPER_RELIC.flavor": "Yes, another cup please. Back to work. Back to work! - The Architect",
+
+  "APP1-FUSION_HAMMER_RELIC.title": "Fusion Hammer",
+  "APP1-FUSION_HAMMER_RELIC.description": "Gain {Energy} Energy at the start of each turn. You can no longer Smith at Rest Sites.",
+  "APP1-FUSION_HAMMER_RELIC.flavor": "Smithing? Not on my watch.",
+  
+  "APP1-RUNIC_DOME_RELIC.title": "Runic Dome",
+  "APP1-RUNIC_DOME_RELIC.description": "At the start of your turn gain an energy. You can no longer see enemy intents.",
+  "APP1-RUNIC_DOME_RELIC.flavor": "The runes are indecipherable.",
+
+  "APP1-BUSTED_CROWN_RELIC.title": "Busted Crown",
+  "APP1-BUSTED_CROWN_RELIC.description": "Gain {Energy} Energy at the start of each turn. Card rewards contain only {CardChoices} card(s).",
+  "APP1-BUSTED_CROWN_RELIC.flavor": "The glow remains.",
+
+  "APP1-SLAVERS_COLLAR_RELIC.title": "Slaver's Collar",
+  "APP1-SLAVERS_COLLAR_RELIC.description": "During Elite and Boss combats, gain {Energy} Energy at the start of each turn.",
+  "APP1-SLAVERS_COLLAR_RELIC.flavor": "You wear it. You are the product.",
+
+  "APP1-TINY_HOUSE_RELIC.title": "Tiny House",
+  "APP1-TINY_HOUSE_RELIC.description": "Upon pickup, gain {MaxHp} Max HP, {Gold} Gold, a card reward, a potion, and upgrade a random card.",
+  "APP1-TINY_HOUSE_RELIC.flavor": "A small place to call home.",
+
+  "APP1-CURSED_KEY_RELIC.title": "Cursed Key",
+  "APP1-CURSED_KEY_RELIC.description": "Gain {Energy} Energy at the start of each turn. Whenever you enter a Treasure room, shuffle a Guilt into your deck.",
+  "APP1-CURSED_KEY_RELIC.flavor": "A key for every lock. A cost for every key.",
+
+  "APP1-SACRED_BARK_RELIC.title": "Sacred Bark",
+  "APP1-SACRED_BARK_RELIC.description": "Double the effectiveness of potions.",
+  "APP1-SACRED_BARK_RELIC.flavor": "The bark is holier than the tree.",
+
+  "APP1-INSERTER_RELIC.title": "Inserter",
+  "APP1-INSERTER_RELIC.description": "Every {Turns} turns, gain 1 Orb slot.",
+  "APP1-INSERTER_RELIC.flavor": "Click. Another socket.",
+
+  "APP1-NUCLEAR_BATTERY_RELIC.title": "Nuclear Battery",
+  "APP1-NUCLEAR_BATTERY_RELIC.description": "At the start of each combat, Channel 1 Plasma.",
+  "APP1-NUCLEAR_BATTERY_RELIC.flavor": "Ooooh...",
+
+  "APP1-MARK_OF_PAIN_RELIC.title": "Mark of Pain",
+  "APP1-MARK_OF_PAIN_RELIC.description": "Gain {Energy} at the start of your turn. At the start of combat, shuffle 2 Wounds into your draw pile.",
+  "APP1-MARK_OF_PAIN_RELIC.flavor": "This brand was used by the northern tribes to signify warriors who had mastered pain in battle.",
+
+  "APP1-RUNIC_CUBE_RELIC.title": "Runic Cube",
+  "APP1-RUNIC_CUBE_RELIC.description": "Whenever you lose HP, draw 1 card.",
+  "APP1-RUNIC_CUBE_RELIC.flavor": "The runes are indecipherable.",
+
+  "APP1-HOVERING_KITE_RELIC.title": "Hovering Kite",
+  "APP1-HOVERING_KITE_RELIC.description": "The first time you discard a card each turn,gain an energy.",
+  "APP1-HOVERING_KITE_RELIC.flavor": "The Kite floats around you in battle, propelled by a mysterious force.",
+
+  "APP1-WRIST_BLADE_RELIC.title": "WristBlade",
+  "APP1-WRIST_BLADE_RELIC.description": "Attacks that cost 0 deal 4 additional damage.",
+  "APP1-WRIST_BLADE_RELIC.flavor": "Handy for assassinations.",
+
+  "APP1-OMAMORI_RELIC.title": "Omamori",
+  "APP1-OMAMORI_RELIC.description": "Negate the next 2 Curses you obtain.",
+  "APP1-OMAMORI_RELIC.flavor": "A common charm for staving off vile spirits. This one seems to possess a spark of divine energy.",
+
+  "APP1-SMILING_MASK_RELIC.title": "Smiling Mask",
+  "APP1-SMILING_MASK_RELIC.description": "The Merchant's card removal service now always costs 50 Gold.",
+  "APP1-SMILING_MASK_RELIC.flavor": "Mask worn by the Merchant. He must have spares...",
+
+  "APP1-TINY_CHEST_RELIC.title": "Tiny Chest",
+  "APP1-TINY_CHEST_RELIC.description": "Every 4th ? room is a Treasure room.",
+  "APP1-TINY_CHEST_RELIC.flavor": "A fine prototype. - The Architect",
+
+  "APP1-PRESERVED_INSECT_RELIC.title": "Preserved Insect",
+  "APP1-PRESERVED_INSECT_RELIC.description": "Enemies in Elite combats have 25% less HP.",
+  "APP1-PRESERVED_INSECT_RELIC.flavor": "The insect seems to create a shrinking aura that targets particularly large enemies.",
+
+  "APP1-TOY_ORNITHOPTER_RELIC.title": "Toy Ornithopter",
+  "APP1-TOY_ORNITHOPTER_RELIC.description": "Whenever you use a potion, heal 5 HP.",
+  "APP1-TOY_ORNITHOPTER_RELIC.flavor": "This little toy is the perfect companion for the lone adventurer!",
+
+  "APP1-BLUE_CANDLE_RELIC.title": "Blue Candle",
+  "APP1-BLUE_CANDLE_RELIC.description": "Unplayable Curse cards can now be played.Whenever you play a Curse, lose 1 HP and Exhaust it.",
+  "APP1-BLUE_CANDLE_RELIC.flavor": "The flame ignites when shrouded in darkness.",
+
+  "APP1-SINGING_BOWL_RELIC.title": "Singing Bowl",
+  "APP1-SINGING_BOWL_RELIC.description": "When adding cards into your deck, you may raise your Max HP by 2 instead.",
+  "APP1-SINGING_BOWL_RELIC.flavor": "This well-used artifact rings out with a beautiful melody when struck.",
+
+  "APP1-INK_BOTTLE_RELIC.title": "Ink Bottle",
+  "APP1-INK_BOTTLE_RELIC.description": "Whenever you play 10 cards, draw 1 card.",
+  "APP1-INK_BOTTLE_RELIC.flavor": "Once exhausted, appears to refill itself in a different color.",
+
+  "APP1-SUNDIAL_RELIC.title": "Sundial",
+  "APP1-SUNDIAL_RELIC.description": "Every 3 times you shuffle your draw pile, gain 2 energy.",
+  "APP1-SUNDIAL_RELIC.flavor": "Early man's foolish obsession with time caused them to look to the sky for guidance, hoping for something permanent. - Zoroth",
+
+  "APP1-QUESTION_CARD_RELIC.title": "Question Card,",
+  "APP1-QUESTION_CARD_RELIC.description": "Future card rewards have 1 additional card to choose from.",
+  "APP1-QUESTION_CARD_RELIC.flavor": "Those with more choices minimize the downside to chaos.- Kublai the Great",
+
+  "APP1-INCENSE_BURNER_RELIC.title": "Incense Burner",
+  "APP1-INCENSE_BURNER_RELIC.description": "Every 6 turns, gain 1 Intangible.",
+  "APP1-INCENSE_BURNER_RELIC.flavor": "The smoke imbues its owner with the spirit of the burned.",
+
+  "APP1-FOSSILIZED_HELIX_RELIC.title": "Fossilized Helix",
+  "APP1-FOSSILIZED_HELIX_RELIC.description": "Prevent the first time you would lose HP each combat.",
+  "APP1-FOSSILIZED_HELIX_RELIC.flavor": "Seemingly indestructible, you wonder what kind of creature this belonged to.",
+
+  "APP1-BIRD_FACED_URN_RELIC.title": "Bird Faced Urn",
+  "APP1-BIRD_FACED_URN_RELIC.description": "Whenever you play a Power card, heal 2 HP.",
+  "APP1-BIRD_FACED_URN_RELIC.flavor": "This urn shows the crow god Mazaleth looking mischievous.",
+
+  "APP1-CALIPERS_RELIC.title": "Calipers",
+  "APP1-CALIPERS_RELIC.description": "At the start of your turn, lose 15 Block rather than all of your Block.",
+  "APP1-CALIPERS_RELIC.flavor": "Mechanical precision leads to greatness - The Architect",
+
+  "APP1-DU_VU_DOLL_RELIC.title": "Du-Vu Doll",
+  "APP1-DU_VU_DOLL_RELIC.description": "For each Curse in your deck, start each combat with 1 Strength.",
+  "APP1-DU_VU_DOLL_RELIC.flavor": "A doll devised to gain strength from malicious energy.",
+
+  "APP1-DEAD_BRANCH_RELIC.title": "Dead Branch",
+  "APP1-DEAD_BRANCH_RELIC.description": "The branch of a tree from a forgotten era.",
+  "APP1-DEAD_BRANCH_RELIC.flavor": "Whenever you Exhaust a card, add a random card into your hand.",
+
+  "APP1-GINGER_RELIC.title": "Ginger,",
+  "APP1-GINGER_RELIC.description": "You can no longer become Weakened.",
+  "APP1-GINGER_RELIC.flavor": "A potent tool in many tonics.",
+
+  "APP1-TURNIP_RELIC.title": "Turnip",
+  "APP1-TURNIP_RELIC.description": "You can no longer become Frail.",
+  "APP1-TURNIP_RELIC.flavor": "Best with Ginger.",
+
+  "APP1-PEACE_PIPE_RELIC.title": "Peace Pipe",
+  "APP1-PEACE_PIPE_RELIC.description": "You can now remove cards from your deck at Rest Sites.",
+  "APP1-PEACE_PIPE_RELIC.flavor": "Clears the mind and cleanses the soul.",
+
+  "APP1-TORII_RELIC.title": "Torii",
+  "APP1-TORII_RELIC.description": "Whenever you would receive 5 or less unblocked attack damage, reduce it to 1.",
+  "APP1-TORII_RELIC.flavor": "Holding the small Torii, you feel a sense of calm and safety drift through your mind.",
+
+  "APP1-CHAMPION_BELT_RELIC.title": "Champion Belt",
+  "APP1-CHAMPION_BELT_RELIC.description": "Whenever you apply Vulnerable, apply 1 Weak.",
+  "APP1-CHAMPION_BELT_RELIC.flavor": "Only the greatest may wear this belt.",
+
+  "APP1-THE_SPECIMEN_RELIC.title": "The Specimen",
+  "APP1-THE_SPECIMEN_RELIC.description": "Whenever an enemy dies, transfer any Poison it has to a random enemy.",
+  "APP1-THE_SPECIMEN_RELIC.flavor": "Fascinating! I found a mutated creature demonstrating astounding toxic properties. Storing a sample for later examination.- Ranwid",
+
+  "APP1-MEDICAL_KIT_RELIC.title": "Medical Kit",
+  "APP1-MEDICAL_KIT_RELIC.description": "Unplayable Status cards can now be played. Whenever you play a Status card, Exhaust it.",
+  "APP1-MEDICAL_KIT_RELIC.flavor": "Has everything you need! Anti-itch, anti-burn, anti-venom, and more!",
+
+  "APP1-CLOCKWORK_SOUVENIR_RELIC.title": "Clockwork Souvenir",
+  "APP1-CLOCKWORK_SOUVENIR_RELIC.description": "Start each combat with 1 Artifact.",
+  "APP1-CLOCKWORK_SOUVENIR_RELIC.flavor": "So many intricate gears.",
+
+  "APP1-STRANGE_SPOON_RELIC.title": "Strange Spoon",
+  "APP1-STRANGE_SPOON_RELIC.description": "Cards which Exhaust when played will instead discard 50% of the time.",
+  "APP1-STRANGE_SPOON_RELIC.flavor": "Staring at the spoon, it appears to bend and twist around before your eyes.",
+
+  "APP1-BOTTLED_FLAME_RELIC.title": "Bottled Flame",
+  "APP1-BOTTLED_FLAME_RELIC.description": "Upon pickup, choose an Attack. Start each combat with this card in your hand.",
+  "APP1-BOTTLED_FLAME_RELIC.flavor": "Inside the bottle resides a flame that eternally burns.",
+
+  "APP1-BOTTLED_LIGHTNING_RELIC.title": "Bottled Lightning",
+  "APP1-BOTTLED_LIGHTNING_RELIC.description": "Upon pickup, choose a Skill. Start each combat with this card in your hand.",
+  "APP1-BOTTLED_LIGHTNING_RELIC.flavor": "Peering into the swirling maelstrom, you see a part of yourself staring back.",
+
+  "APP1-BOTTLED_TORNADO_RELIC.title": "Bottled Tornado",
+  "APP1-BOTTLED_TORNADO_RELIC.description": "Upon pickup, choose a Power card. Start each combat with this card in your hand.",
+  "APP1-BOTTLED_TORNADO_RELIC.flavor": "The bottle gently hums and whirs.",
+
+  "APP1-NEOW_BOSS_SWAP_RELIC.title": "Neow's Trade",
+  "APP1-NEOW_BOSS_SWAP_RELIC.description": "Replace your initial relic with a boss relic.",
+  "APP1-NEOW_BOSS_SWAP_RELIC.flavor": "Make a bet.",
+
+  "APP1-WINGED_BOOTS_RELIC.title": "Winged Boots",
+  "APP1-WINGED_BOOTS_RELIC.description": "You may ignore paths when choosing the next rooms to travel to {Rooms} times.",
+  "APP1-WINGED_BOOTS_RELIC.flavor": "Stylish.",
+
+  "APP1-ORANGE_PELLETS_RELIC.title": "Orange Pellets",
+  "APP1-ORANGE_PELLETS_RELIC.description": "Whenever you play a Power, Attack, and Skill in the same turn, remove all of your debuffs.",
+  "APP1-ORANGE_PELLETS_RELIC.flavor": "Made from various fungi found throughout the Spire, they will stave off any affliction.",
+
+  "APP1-NEOWS_LAMENT_RELIC.title": "Neows Blessing",
+  "APP1-NEOWS_LAMENT_RELIC.description": "Enemies in your first 3 combats will have 1 HP.",
+  "APP1-NEOWS_LAMENT_RELIC.flavor": "The blessing of lamentation bestowed by Neow.",
+
+  "CURSED_PEARL.title":"Cursed Pearl",
+  "CURSED_PEARL.description":"Lose Hp ,gain 250 gold.",
+  "CURSED_PEARL.eventDescription":"Lose 25% Hp ,gain 250 gold.",
+
+  "APP1-MATRYOSHKA_RELIC.title": "Matryoshka",
+  "APP1-MATRYOSHKA_RELIC.description": "The next 2 non-Boss chests you open contain 2 Relics.",
+  "APP1-MATRYOSHKA_RELIC.flavor": "A stackable set of painted dolls. The paint depicts an unknown bird with white eyes and blue feathers.",
+  
+  "APP1-MAGIC_FLOWER_RELIC.title": "Magic Flower",
+  "APP1-MAGIC_FLOWER_RELIC.description": "Healing is {Percent}% more effective during combat.",
+  "APP1-MAGIC_FLOWER_RELIC.flavor":"A flower long thought extinct, somehow preserved in perfect condition."
+  
+}

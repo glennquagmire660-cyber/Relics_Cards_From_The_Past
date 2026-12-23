@@ -1,0 +1,198 @@
+﻿{
+    "APP1-COFFEE_DRIPPER_RELIC.title": "咖啡滤纸",
+    "APP1-COFFEE_DRIPPER_RELIC.description": "在每回合开始时获得 {Energy} 点费用。你无法在休息处休息。",
+    "APP1-COFFEE_DRIPPER_RELIC.flavor": "好的，请再来一杯。继续工作，继续工作！”——建筑师",
+    
+    "APP1-FUSION_HAMMER_RELIC.title": "融合之锤",
+    "APP1-FUSION_HAMMER_RELIC.description": "在每回合开始时获得 {Energy} 点费用。你无法在休息处锻造。",
+    "APP1-FUSION_HAMMER_RELIC.flavor": "一旦握住，就永远无法放下。",
+    
+    "APP1-RUNIC_DOME_RELIC.title": "符文圆顶",
+    "APP1-RUNIC_DOME_RELIC.description": "在每回合开始时获得 {Energy} 点费用。所有人无法再看见敌人的意图。",
+    "APP1-RUNIC_DOME_RELIC.flavor": "上面的符文无法辨识。",
+
+    "APP1-BUSTED_CROWN_RELIC.title": "破碎金冠",
+    "APP1-BUSTED_CROWN_RELIC.description": "在每回合开始时获得 {Energy} 点费用。卡牌奖励仅出现 {CardChoices} 张牌。",
+    "APP1-BUSTED_CROWN_RELIC.flavor": "仍有余晖。",
+
+    "APP1-SLAVERS_COLLAR_RELIC.title": "奴隶贩子颈环",
+    "APP1-SLAVERS_COLLAR_RELIC.description": "在精英战与 Boss 战中，每回合开始时获得 {Energy} 点费用。",
+    "APP1-SLAVERS_COLLAR_RELIC.flavor": "锈蚀可憎的铁链。",
+
+    "APP1-TINY_HOUSE_RELIC.title": "小房子",
+    "APP1-TINY_HOUSE_RELIC.description": "拾取时：最大生命值 +{MaxHp}，获得 {Gold} 金币，获得卡牌奖励与药水，并升级一张随机牌。",
+    "APP1-TINY_HOUSE_RELIC.flavor": "“一项近乎完美的微缩化工程。这是我至今最优秀的作品，但仍然远远不够。”——建筑师",
+
+    "APP1-CURSED_KEY_RELIC.title": "诅咒钥匙",
+    "APP1-CURSED_KEY_RELIC.description": "在每回合开始时获得 {Energy} 点费用。每当你进入宝箱房，将一张「愧疚」加入牌组。",
+    "APP1-CURSED_KEY_RELIC.flavor": "你能感到这把钥匙上散发出邪恶的能量。力量总是需要付出代价的。",
+
+    "APP1-SACRED_BARK_RELIC.title": "神圣树皮",
+    "APP1-SACRED_BARK_RELIC.description": "药水的效果翻倍。",
+    "APP1-SACRED_BARK_RELIC.flavor": "传说中来自于世界树上的一块树皮。",
+
+    "APP1-INSERTER_RELIC.title": "机械臂",
+    "APP1-INSERTER_RELIC.description": "每 {Turns} 个回合，获得 1 个充能球栏位。",
+    "APP1-INSERTER_RELIC.flavor": "抓取。放置。堆叠。重复。",
+
+    "APP1-NUCLEAR_BATTERY_RELIC.title": "核电池",
+    "APP1-NUCLEAR_BATTERY_RELIC.description": "战斗开始时，激发 1 个等离子充能球。",
+    "APP1-NUCLEAR_BATTERY_RELIC.flavor": "哇噢……",
+
+    "APP1-MARK_OF_PAIN_RELIC.title": "痛楚印记",
+    "APP1-MARK_OF_PAIN_RELIC.description": "每回合开始获得 {Energy} 点费用。战斗开始时，将 2 张伤口加入你的抽牌堆。",
+    "APP1-MARK_OF_PAIN_RELIC.flavor": "北方部落中使用这个工具来给那些在战斗中掌握痛楚的战士们打上烙印。",
+
+    "APP1-RUNIC_CUBE_RELIC.title": "符文立方体",
+    "APP1-RUNIC_CUBE_RELIC.description": "每当你失去生命时，抽 1 张牌。",
+    "APP1-RUNIC_CUBE_RELIC.flavor": "上面的符文无法辨识。",
+
+    "APP1-HOVERING_KITE_RELIC.title": "悬浮风筝",
+    "APP1-HOVERING_KITE_RELIC.description": "每回合中你第一次弃牌时，获得 {Energy} 点费用。",
+    "APP1-HOVERING_KITE_RELIC.flavor": "风筝在战斗中飘浮在你的身旁，不知是何种神秘的力量让它能浮在空中。",
+
+    "APP1-WRIST_BLADE_RELIC.title": "袖箭",
+    "APP1-WRIST_BLADE_RELIC.description": "费用为 0 的攻击牌 额外造成 4 点伤害。",
+    "APP1-WRIST_BLADE_RELIC.flavor": "实用的暗杀工具。",
+
+    "APP1-OMAMORI_RELIC.title": "御守",
+    "APP1-OMAMORI_RELIC.description": "抵消你接下来获得的 2 张诅咒。",
+    "APP1-OMAMORI_RELIC.flavor": "常见的用来抵御邪灵的护身符，这个护符里似乎有一股神圣的能量。",
+
+    "APP1-SMILING_MASK_RELIC.title": "微笑面具",
+    "APP1-SMILING_MASK_RELIC.description": "商店中移除卡牌的价格变为 50 金币。",
+    "APP1-SMILING_MASK_RELIC.flavor": "安东尼最畏惧的遗物之一，是商人戴着的面具，看来他有很多备用的……",
+
+    "APP1-TINY_CHEST_RELIC.title": "小宝箱",
+    "APP1-TINY_CHEST_RELIC.description": "你进入的每第 4 个未知问号房间会变成宝箱房。",
+    "APP1-TINY_CHEST_RELIC.flavor": "作为原型而言相当不错。”——建筑师",
+
+    "APP1-PRESERVED_INSECT_RELIC.title": "昆虫标本",
+    "APP1-PRESERVED_INSECT_RELIC.description": "精英战斗开始时，所有敌人失去 25% 最大生命。",
+    "APP1-PRESERVED_INSECT_RELIC.flavor": "这只昆虫似乎会对尤其巨大的敌人们散发出虚弱的光环。",
+
+    "APP1-TOY_ORNITHOPTER_RELIC.title": "玩具扑翼飞机",
+    "APP1-TOY_ORNITHOPTER_RELIC.description": "每当你使用药水时，回复 5 点生命。",
+    "APP1-TOY_ORNITHOPTER_RELIC.flavor": "这个小玩具最适合陪伴孤独一人的冒险者啦！",
+
+    "APP1-BLUE_CANDLE_RELIC.title": "蓝蜡烛",
+    "APP1-BLUE_CANDLE_RELIC.description": "诅咒可以打出。打出诅咒时受到 1 点伤害，并将该牌消耗。",
+    "APP1-BLUE_CANDLE_RELIC.flavor": "当处于黑暗中时，这支蜡烛会自动点燃。",
+
+    "APP1-SINGING_BOWL_RELIC.title": "颂钵",
+    "APP1-SINGING_BOWL_RELIC.description": "卡牌奖励增加一个选项：获得 2 点最大生命。",
+    "APP1-SINGING_BOWL_RELIC.flavor": "这件被使用过无数次的法器在被敲打时会发出不绝于耳的悠扬旋律，也被称为“唱歌碗”。",
+
+    "APP1-INK_BOTTLE_RELIC.title": "墨水瓶",
+    "APP1-INK_BOTTLE_RELIC.description": "每打出 {Cards} 张牌，抽 {Draw} 张牌。",
+    "APP1-INK_BOTTLE_RELIC.flavor": "每次用光，都会自动装满一种颜色不同的墨水。",
+
+    "APP1-SUNDIAL_RELIC.title": "日晷",
+    "APP1-SUNDIAL_RELIC.description": "每洗牌 {Shuffles} 次，获得 {Energy} 点费用。",
+    "APP1-SUNDIAL_RELIC.flavor": "古代人类愚昧地执着于时间，他们抬头望向天空，希望能得到永恒的引导。——佐罗斯",
+
+    "APP1-QUESTION_CARD_RELIC.title": "问号牌",
+    "APP1-QUESTION_CARD_RELIC.description": "卡牌奖励的选项数量增加 1。",
+    "APP1-QUESTION_CARD_RELIC.flavor": "选择多，则不受其乱。——忽必烈大帝",
+
+    "APP1-INCENSE_BURNER_RELIC.title": "香炉",
+    "APP1-INCENSE_BURNER_RELIC.description": "每 {Turns} 个回合，获得 {Amount} 层无实体。",
+    "APP1-INCENSE_BURNER_RELIC.flavor": "香炉中的烟让拥有者获得被焚烧者的灵力。",
+
+    "APP1-FOSSILIZED_HELIX_RELIC.title": "螺类化石",
+    "APP1-FOSSILIZED_HELIX_RELIC.description": "每场战斗开始时，获得 {Amount} 层缓冲。",
+    "APP1-FOSSILIZED_HELIX_RELIC.flavor": "似乎坚不可摧，你很好奇究竟是何种生物曾拥有这样的部分。",
+
+    "APP1-BIRD_FACED_URN_RELIC.title": "鸟面瓮",
+    "APP1-BIRD_FACED_URN_RELIC.description": "每当你打出一张能力牌，回复 {Heal} 点生命。",
+    "APP1-BIRD_FACED_URN_RELIC.flavor": "这个瓮上雕着乌鸦之神Mazaleth嘲弄的样貌。",
+
+    "APP1-CALIPERS_RELIC.title": "外卡钳",
+    "APP1-CALIPERS_RELIC.description": "在你的回合开始时，失去 {BlockLoss} 点格挡，而不是失去所有格挡。",
+    "APP1-CALIPERS_RELIC.flavor": "机械精度正是通向崇高之路。——建筑师",
+
+    "APP1-DU_VU_DOLL_RELIC.title": "巫毒娃娃",
+    "APP1-DU_VU_DOLL_RELIC.description": "在每场战斗开始时，你的牌组中每有一张诅咒，获得 1 点力量。",
+    "APP1-DU_VU_DOLL_RELIC.flavor": "一个设计为能从邪恶能量中获得力量的娃娃。",
+
+    "APP1-DEAD_BRANCH_RELIC.title": "枯木树枝",
+    "APP1-DEAD_BRANCH_RELIC.description": "每当你消耗一张牌，将一张随机牌加入手牌。",
+    "APP1-DEAD_BRANCH_RELIC.flavor": "一个早已被遗忘的时代所遗留下来的树木枝条。",
+
+    "APP1-GINGER_RELIC.title": "生姜",
+    "APP1-GINGER_RELIC.description": "你不会再获得虚弱。",
+    "APP1-GINGER_RELIC.flavor": "在许多补品中都能用上的好东西。",
+
+    "APP1-TURNIP_RELIC.title": "萝卜",
+    "APP1-TURNIP_RELIC.description": "你不会再获得脆弱。",
+    "APP1-TURNIP_RELIC.flavor": "与生姜搭配尤为适合",
+
+    "APP1-PEACE_PIPE_RELIC.title": "宁静烟斗",
+    "APP1-PEACE_PIPE_RELIC.description": "你可以在休息处移除一张牌。",
+    "APP1-PEACE_PIPE_RELIC.flavor": "放空心智，洁净灵魂。",
+
+    "APP1-TORII_RELIC.title": "鸟居",
+    "APP1-TORII_RELIC.description": "每当你将受到 5 点或更少的攻击伤害时，改为受到 1 点伤害。",
+    "APP1-TORII_RELIC.flavor": "你拿着这个小小的鸟居，感觉心中有一股宁静与安全的感觉。",
+
+    "APP1-CHAMPION_BELT_RELIC.title": "冠军腰带",
+    "APP1-CHAMPION_BELT_RELIC.description": "每当你对敌人施加易伤时，对目标施加 {WeakAmount} 层虚弱。",
+    "APP1-CHAMPION_BELT_RELIC.flavor": "只有最强者才配佩戴这条腰带。",
+
+    "APP1-THE_SPECIMEN_RELIC.title": "生物样本",
+    "APP1-THE_SPECIMEN_RELIC.description": "当一名敌人死亡时，将其身上的毒转移到一名随机敌人。",
+    "APP1-THE_SPECIMEN_RELIC.flavor": "“有意思！我发现了一个有着惊人毒性的变异生物，先采集份样本以后再仔细研究吧。”——兰伟德",
+
+    "APP1-MEDICAL_KIT_RELIC.title": "医疗包",
+    "APP1-MEDICAL_KIT_RELIC.description": "状态牌可以打出。打出状态牌时将其消耗。",
+    "APP1-MEDICAL_KIT_RELIC.flavor": "什么都有！治痒痒、治烧伤、治中毒，应有尽有！",
+
+    "APP1-CLOCKWORK_SOUVENIR_RELIC.title": "齿轮工艺品",
+    "APP1-CLOCKWORK_SOUVENIR_RELIC.description": "在每场战斗开始时，获得 {Artifact} 层人工制品。",
+    "APP1-CLOCKWORK_SOUVENIR_RELIC.flavor": "你看里面齿轮这么多，是不是很精巧。",
+
+    "APP1-STRANGE_SPOON_RELIC.title": "奇怪的勺子",
+    "APP1-STRANGE_SPOON_RELIC.description": "除状态牌和小刀之外的消耗牌在打出时有 50% 的概率进入弃牌堆。",
+    "APP1-STRANGE_SPOON_RELIC.flavor": "如果你盯着这把勺子看，它似乎就会在你眼前弯曲变形。",
+
+    "APP1-BOTTLED_FLAME_RELIC.title": "瓶装火焰",
+    "APP1-BOTTLED_FLAME_RELIC.description": "拾起时，选择一张攻击牌。该牌获得附魔瓶装。",
+    "APP1-BOTTLED_FLAME_RELIC.flavor": "在这个瓶子里，有着一团永远燃烧的火焰。",
+
+    "APP1-BOTTLED_LIGHTNING_RELIC.title": "瓶装闪电",
+    "APP1-BOTTLED_LIGHTNING_RELIC.description": "拾起时，选择一张技能牌。该牌获得附魔瓶装。",
+    "APP1-BOTTLED_LIGHTNING_RELIC.flavor": "细看这团旋转的雷云，你仿佛能看见自己的一部分在回望着你。",
+
+    "APP1-BOTTLED_TORNADO_RELIC.title": "瓶装旋风",
+    "APP1-BOTTLED_TORNADO_RELIC.description": "拾起时，选择一张能力牌。该牌获得附魔瓶装。",
+    "APP1-BOTTLED_TORNADO_RELIC.flavor": "这个瓶子中传来轻轻的嗡嗡声与嗖嗖声。",
+
+    "APP1-NEOW_BOSS_SWAP_RELIC.title": "涅奥的交易",
+    "APP1-NEOW_BOSS_SWAP_RELIC.description": "失去你的初始遗物。获得一件随机 Boss 遗物。",
+    "APP1-NEOW_BOSS_SWAP_RELIC.flavor": "赌博选项。",
+    
+    "APP1-WINGED_BOOTS_RELIC.title": "羽翼之靴",
+    "APP1-WINGED_BOOTS_RELIC.description": "选择下一房间时，你可以无视路线连接，共 {Rooms} 次。",
+    "APP1-WINGED_BOOTS_RELIC.flavor": "很帅气。",
+    
+    "APP1-ORANGE_PELLETS_RELIC.title": "橙色药丸",
+    "APP1-ORANGE_PELLETS_RELIC.description": "你每在同一回合内打出能力牌、攻击牌和技能牌各一张，移除你身上的所有负面效果。",
+    "APP1-ORANGE_PELLETS_RELIC.flavor": "用塔里各处真菌做出来的药，包治百病！",
+
+    "APP1-NEOWS_LAMENT_RELIC.title": "涅奥的悲恸",
+    "APP1-NEOWS_LAMENT_RELIC.description": "进入的前 3 场战斗中，所有怪物的生命变为 1。",
+    "APP1-NEOWS_LAMENT_RELIC.flavor": "涅奥赐予你的祝福，有着悲恸之力。",
+    
+    "CURSED_PEARL.title":"诅咒珍珠",
+    "CURSED_PEARL.description":"拾起时，失去最大生命值的 25% 的生命值，获得250金币",
+    "CURSED_PEARL.eventDescription": "拾起时，失去最大生命值的 25% 的生命值，获得250金币",
+
+    "APP1-MATRYOSHKA_RELIC.title": "套娃",
+    "APP1-MATRYOSHKA_RELIC.description": "进入宝箱房间时，额外获得一次遗物奖励。可触发{Relics}次。",
+    "APP1-MATRYOSHKA_RELIC.flavor": "一套环环相套的娃娃，上面的图案是一只白眼蓝羽毛的鸟，你不知道这是只什么鸟。",
+
+    "APP1-MAGIC_FLOWER_RELIC.title": "魔法花",
+    "APP1-MAGIC_FLOWER_RELIC.description": "在战斗中恢复生命时，恢复效果提升{Percent}%。",
+    "APP1-MAGIC_FLOWER_RELIC.flavor":"被认为是早已绝种的一朵花，竟被完美地保存了下来。"
+}    
+

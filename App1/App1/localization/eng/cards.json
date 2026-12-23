@@ -1,0 +1,278 @@
+{
+  "APP1-CORRUPTION_CARD.title": "Corruption",
+  "APP1-CORRUPTION_CARD.description": "Skills cost 0.Whenever you play a Skill, Exhaust it.",
+  "APP1-CORRUPTION_CARD.upgradeDescription": "Skills cost 0.Whenever you play a Skill, Exhaust it.",
+
+  "APP1-WRAITH_FORM_CARD.title": "Wraith Form",
+  "APP1-WRAITH_FORM_CARD.description":"Gain {IntangiblePower} Icon Intangible Intangible.At the end of your turn, lose 1 Icon Dexterity Dexterity.",
+  "APP1-WRAITH_FORM_CARD.upgradeDescription": "Gain {IntangiblePower} Icon Intangible Intangible.At the end of your turn, lose 1 Icon Dexterity Dexterity.",
+
+  "APP1-BIASED_COGNITION_CARD.title": "Biased Cognition",
+  "APP1-BIASED_COGNITION_CARD.description": "Gain {FocusPower} Icon Focus Focus.At the start of your turn, lose 1 Icon Focus Focus.",
+  "APP1-BIASED_COGNITION_CARD.upgradeDescription": "Gain {FocusPower} Icon Focus Focus.At the start of your turn, lose 1 Icon Focus Focus.",
+
+  "APP1-SEALED_THRONE_CARD.title": "The Sealed Throne",
+  "APP1-SEALED_THRONE_CARD.description": "Whenever you play a card, gain 1 star.",
+  "APP1-SEALED_THRONE_CARD.upgradeDescription": "Whenever you play a card, gain 1 star.",
+
+  "APP1-FORBIDDEN_GRIMOIRE_CARD.title": "Forbidden Grimoire",
+  "APP1-FORBIDDEN_GRIMOIRE_CARD.description": "At the end of combat, you may remove a card from your Deck.",
+  "APP1-FORBIDDEN_GRIMOIRE_CARD.upgradeDescription": "At the end of combat, you may remove a card from your Deck.",
+
+  "APP1-EVOLVE_CARD.title": "Evolve",
+  "APP1-EVOLVE_CARD.description": "Whenever you draw a Status card, draw 1 card.",
+  "APP1-EVOLVE_CARD.upgradeDescription": "Whenever you draw a Status card, draw 1 card.",
+
+  "APP1-FIRE_BREATHING_CARD.title": "Fire Breathing",
+  "APP1-FIRE_BREATHING_CARD.description": "Whenever you draw a Status or Curse card,deal {Amount} damage to ALL enemies.",
+  "APP1-FIRE_BREATHING_CARD.upgradeDescription": "Whenever you draw a Status or Curse card,deal {Amount} damage to ALL enemies.",
+
+  "APP1-RECURSION_CARD.title": "Recursion",
+  "APP1-RECURSION_CARD.description": "Consume your rightmost Orb and use its Evoke effect.",
+  "APP1-RECURSION_CARD.upgradeDescription": "Consume your rightmost Orb and use its Evoke effect.",
+
+  "APP1-CORE_SURGE_CARD.title": "Core Surge",
+  "APP1-CORE_SURGE_CARD.description": "Deal {Damage} damage.Gain {ArtifactPower} Artifact.Exhaust.",
+  "APP1-CORE_SURGE_CARD.upgradeDescription": "Deal {Damage} damage.Gain {ArtifactPower} Artifact.Exhaust.",
+
+  "APP1-EVISCERATE_CARD.title": "Eviscerate",
+  "APP1-EVISCERATE_CARD.description": "Costs 1 less  for each card discarded this turn.Deal {Damage} damage {Repeat} times.",
+  "APP1-EVISCERATE_CARD.upgradeDescription": "Costs 1 less  for each card discarded this turn.Deal {Damage} damage {Repeat} times.",
+
+  "APP1-APOTHEOSIS_CARD.title": "Apotheosis",
+  "APP1-APOTHEOSIS_CARD.description": "Upgrade ALL your cards for the rest of combat.",
+  "APP1-APOTHEOSIS_CARD.upgradeDescription": "Upgrade ALL your cards for the rest of combat.",
+
+  "APP1-PANACEA_CARD.title": "Panacea",
+  "APP1-PANACEA_CARD.description": "Gain 1 Artifact.",
+  "APP1-PANACEA_CARD.upgradeDescription": "Gain 1 Artifact.",
+
+  "APP1-SELF_REPAIR_CARD.title": "Self Repair",
+  "APP1-SELF_REPAIR_CARD.description": "At the end of combat, heal {Amount} HP.",
+  "APP1-SELF_REPAIR_CARD.upgradeDescription": "At the end of combat, heal {Amount} HP.",
+
+  "APP1-REAPER_CARD.title": "Reaper",
+  "APP1-REAPER_CARD.description": "Deal {Damage} damage to ALL enemies. Heal HP equal to unblocked damage.",
+  "APP1-REAPER_CARD.upgradeDescription": "Deal {Damage} damage to ALL enemies. Heal HP equal to unblocked damage.",
+
+  "APP1-EXHUME_CARD.title": "Exhume",
+  "APP1-EXHUME_CARD.description": "Put a card from your Exhaust pile into your hand.",
+  "APP1-EXHUME_CARD.selection_prompt": "Select a card to your hand.",
+  "APP1-EXHUME_CARD.upgradeDescription": "Put a card from your Exhaust pile into your hand.",
+
+  "APP1-SHOCKWAVE_CARD.title": "Shockwave",
+  "APP1-SHOCKWAVE_CARD.description": "Apply {Weak:diff()} Weak and {Vulnerable:diff()} Vulnerable to ALL enemies.",
+  "APP1-SHOCKWAVE_CARD.upgradeDescription":"Apply {Weak:diff()} Weak and {Vulnerable:diff()} Vulnerable to ALL enemies.",
+
+  "APP1-BERSERK_CARD.title": "Berserk",
+  "APP1-BERSERK_CARD.description": "Gain {Vulnerable:diff()} Vulnerable. At the start of your turn, gain 1 Energy.",
+  "APP1-BERSERK_CARD.upgradeDescription": "Gain {Vulnerable:diff()} Vulnerable. At the start of your turn, gain 1 Energy.",
+
+  "APP1-BRUTALITY_CARD.title": "Brutality",
+  "APP1-BRUTALITY_CARD.description": "At the start of your turn, lose 1 HP and draw 1 card.",
+  "APP1-BRUTALITY_CARD.upgradeDescription": "At the start of your turn, lose 1 HP and draw 1 card.",
+
+  "APP1-ENTRENCH_CARD.title": "Entrench",
+  "APP1-ENTRENCH_CARD.description": "Gain Block equal to your current Block.",
+  "APP1-ENTRENCH_CARD.upgradeDescription": "Gain Block equal to your current Block.",
+
+  "APP1-HARD_BRACE_CARD.title": "Power Through",
+  "APP1-HARD_BRACE_CARD.description": "Gain {Block:diff()} Block.Add 2 Wounds into your Hand.",
+  "APP1-HARD_BRACE_CARD.upgradeDescription": "Gain {Block:diff()} Block.Add 2 Wounds into your Hand.",
+
+  "APP1-SEARING_BLOW_CARD.title": "Searing Blow",
+  "APP1-SEARING_BLOW_CARD.description": "Deal {Damage:diff()} damage.",
+  "APP1-SEARING_BLOW_CARD.upgradeDescription": "Deal {Damage:diff()} damage.",
+
+  "APP1-CONCENTRATE_CARD.title": "Concentrate",
+  "APP1-CONCENTRATE_CARD.description": "Discard {Discard:diff()} cards.Gain 2 Energy.",
+  "APP1-CONCENTRATE_CARD.upgradeDescription": "Discard {Discard:diff()} cards.Gain 2 Energy.",
+  "CONCENTRATE.selection_prompt": "Choose cards to discard",
+  
+  "APP1-TERROR_CARD.title": "Terror",
+  "APP1-TERROR_CARD.description": "Apply 1 Vulnerable.Apply 1 Terror.",
+  "APP1-TERROR_CARD.upgradeDescription": "Apply 1 Vulnerable.Apply 1 Terror.",
+
+  
+  "APP1-DOOM_AND_GLOOM_CARD.title": "Doom and Gloom",
+  "APP1-DOOM_AND_GLOOM_CARD.description": "Deal {Damage:diff()} damage to ALL enemies.Channel 1 Dark.",
+  "APP1-DOOM_AND_GLOOM_CARD.upgradeDescription": "Deal {Damage:diff()} damage to ALL enemies.Channel 1 Dark.",
+  
+  "APP1-UNLOAD_CARD.title": "Unload", 
+  "APP1-UNLOAD_CARD.description": "Deal {Damage:diff()} damage to ALL enemies.Discard all non-Attack cards in your Hand.",
+  "APP1-UNLOAD_CARD.upgradeDescription": "Deal {Damage:diff()} damage to ALL enemies.Discard all non-Attack cards in your Hand.",
+
+  "APP1-PHANTOM_KILLER_CARD.title": "Phantom Killer",
+  "APP1-PHANTOM_KILLER_CARD.description": "Next turn, Attacks deal double damage.",
+  "APP1-PHANTOM_KILLER_CARD.upgradeDescription": "Next turn, Attacks deal double damage.",
+
+  "APP1-SETUP_CARD.title": "Setup",
+  "APP1-SETUP_CARD.description": "Put a card from your Hand on top of your Draw Pile.It costs 0 until played once.",
+  "APP1-SETUP_CARD.upgradeDescription": "Put a card from your Hand on top of your Draw Pile.It costs 0 until played once.",
+  "SETUP.selection_prompt": "Choose a card to set up",
+
+  "APP1-CALCULATED_GAMBLE_CARD.title": "Calculated Gamble",
+  "APP1-CALCULATED_GAMBLE_CARD.description": "Discard your hand. Draw that many cards.",
+  "APP1-CALCULATED_GAMBLE_CARD.upgradeDescription": "Discard your hand. Draw that many cards. Retain.",
+
+  "APP1-BLADE_DANCE_CARD.title": "Blade Dance",
+  "APP1-BLADE_DANCE_CARD.description": "Add {Cards} Shivs into your Hand.",
+  "APP1-BLADE_DANCE_CARD.upgradeDescription": "Add {Cards} Shivs into your Hand.",
+
+  "APP1-FLEX_CARD.title": "Flex",
+  "APP1-FLEX_CARD.description": "Gain {Strength} Strength. At the end of your turn, lose {Strength} Strength.",
+  "APP1-FLEX_CARD.upgradeDescription": "Gain {Strength} Strength. At the end of your turn, lose {Strength} Strength.",
+
+  "APP1-SPOT_WEAKNESS_CARD.title": "Spot Weakness",
+  "APP1-SPOT_WEAKNESS_CARD.description": "If the enemy intends to attack, gain {Strength} Strength.",
+  "APP1-SPOT_WEAKNESS_CARD.upgradeDescription": "If the enemy intends to attack, gain {Strength} Strength.",
+
+  "APP1-LIMIT_BREAK_CARD.title": "Limit Break",
+  "APP1-LIMIT_BREAK_CARD.description": "Double your Strength.",
+  "APP1-LIMIT_BREAK_CARD.upgradeDescription": "Double your Strength.",
+
+  "APP1-BANDAGE_UP_CARD.title": "Bandage Up",
+  "APP1-BANDAGE_UP_CARD.description": "Gain {Heal} HP.",
+  "APP1-BANDAGE_UP_CARD.upgradeDescription": "Gain {Heal} HP.",
+
+  "APP1-SNEAKY_STRIKE_CARD.title": "Sneaky Strike",
+  "APP1-SNEAKY_STRIKE_CARD.description": "Deal {Damage} damage. If you have discarded a card this turn, gain 2 Energy.",
+  "APP1-SNEAKY_STRIKE_CARD.upgradeDescription": "Deal {Damage} damage. If you have discarded a card this turn, gain 2 Energy.",
+
+  "APP1-HEAVY_BLADE_CARD.title": "Heavy Blade",
+  "APP1-HEAVY_BLADE_CARD.description": "Deal {Damage} damage. Strength affects Heavy Blade {StrengthMult} times.（{ExtraDamage}）",
+  "APP1-HEAVY_BLADE_CARD.upgradeDescription": "Deal {Damage} damage. Strength affects Heavy Blade {StrengthMult} times.（{ExtraDamage}）",
+
+  "APP1-WAR_CRY_CARD.title": "War Cry",
+  "APP1-WAR_CRY_CARD.description": "Draw {Cards} card.Put a card from your hand onto the top of your draw pile.",
+  "APP1-WAR_CRY_CARD.upgradeDescription": "Draw {Cards} card.Put a card from your hand onto the top of your draw pile.",
+  "WAR_CRY.selection_prompt": "Select a card from your hand onto the top of your draw pile.",
+
+  "APP1-RECKLESS_CHARGE_CARD.title": "Reckless Charge",
+  "APP1-RECKLESS_CHARGE_CARD.description": "Deal {Damage} damage.Shuffle a Dazed into your draw pile.",
+  "APP1-RECKLESS_CHARGE_CARD.upgradeDescription": "Deal {Damage} damage.Shuffle a Dazed into your draw pile.",
+
+  "APP1-WILD_STRIKE_CARD.title": "Wild Strike",
+  "APP1-WILD_STRIKE_CARD.description": "Deal {Damage} damage.Shuffle a Wound into your draw pile.",
+  "APP1-WILD_STRIKE_CARD.upgradeDescription": "Deal {Damage} damage.Shuffle a Wound into your draw pile.",
+
+  "APP1-SEEING_RED_CARD.title": "Seeing Red",
+  "APP1-SEEING_RED_CARD.description": "Gain {Energy} energy.",
+  "APP1-SEEING_RED_CARD.upgradeDescription": "Gain {Energy} energy.",
+
+  "APP1-SENTINEL_CARD.title": "Sentinel",
+  "APP1-SENTINEL_CARD.description": "Gain {Block} Icon Block Block.If this card is Exhausted,gain {Energy} energy.",
+  "APP1-SENTINEL_CARD.upgradeDescription": "Gain {Block} Icon Block Block.If this card is Exhausted,gain {Energy} energy.",
+
+  "APP1-DROPKICK_CARD.title": "Dropkick",
+  "APP1-DROPKICK_CARD.description": "Deal {Damage} damage.If the enemy has Icon Vulnerable Vulnerable,gain 1 Energy and draw 1 card.",
+  "APP1-DROPKICK_CARD.upgradeDescription": "Deal {Damage} damage.If the enemy has Icon Vulnerable Vulnerable,gain 1 Energy and draw 1 card.",
+
+  "APP1-SEVER_SOUL_CARD.title": "Sever Sour",
+  "APP1-SEVER_SOUL_CARD.description": "Exhaust all non-Attack cards in your hand.Deal {Damage} damage.",
+  "APP1-SEVER_SOUL_CARD.upgradeDescription": "Exhaust all non-Attack cards in your hand.Deal {Damage} damage.",
+
+  "APP1-IMMOLATE_CARD.title": "Immolate",
+  "APP1-IMMOLATE_CARD.description": "Deal {Damage} damage to ALL enemies.Add a Burn into your discard pile.",
+  "APP1-IMMOLATE_CARD.upgradeDescription": "Deal {Damage} damage to ALL enemies.Add a Burn into your discard pile.",
+
+  "APP1-CLEAVE_CARD.title": "Cleave",
+  "APP1-CLEAVE_CARD.description": "Deal {Damage} damage to ALL enemies.",
+  "APP1-CLEAVE_CARD.upgradeDescription": "Deal {Damage} damage to ALL enemies.",
+
+  "APP1-CLOTHESLINE_CARD.title": "Clothesline",
+  "APP1-CLOTHESLINE_CARD.description": "Deal {Damage} damage.Apply {Weak} Icon Weak Weak.",
+  "APP1-CLOTHESLINE_CARD.upgradeDescription": "Deal {Damage} damage.Apply {Weak} Icon Weak Weak.",
+
+  "APP1-BLOOD_FOR_BLOOD_CARD.title": "Blood For Blood",
+  "APP1-BLOOD_FOR_BLOOD_CARD.description": "Costs 1 less Energy for each time you lose HP this combat.Deal {Damage} damage.",
+  "APP1-BLOOD_FOR_BLOOD_CARD.upgradeDescription": "Costs 1 less Energy for each time you lose HP this combat.Deal {Damage} damage.",
+
+  "APP1-CARNAGE_CARD.title": "Carnage",
+  "APP1-CARNAGE_CARD.description": "Deal {Damage} damage.",
+  "APP1-CARNAGE_CARD.upgradeDescription": "Deal {Damage} damage.",
+
+  "APP1-PUMMEL_CARD.title": "Pummel",
+  "APP1-PUMMEL_CARD.description": "Deal {Damage} damage {Repeat} times.",
+  "APP1-PUMMEL_CARD.upgradeDescription": "Deal {Damage} damage {Repeat} times.",
+
+  "APP1-DISARM_CARD.title": "Disarm",
+  "APP1-DISARM_CARD.description": "Enemy loses {Strength} Strength Strength.",
+  "APP1-DISARM_CARD.upgradeDescription": "Enemy loses {Strength} Strength Strength.",
+
+  "APP1-GHOSTLY_ARMOR_CARD.title": "Ghostly Armor",
+  "APP1-GHOSTLY_ARMOR_CARD.description": "Gain {Block} Block.",
+  "APP1-GHOSTLY_ARMOR_CARD.upgradeDescription": "Gain {Block} Block.",
+
+  "APP1-INTIMIDATE_CARD.title": "Intimidate",
+  "APP1-INTIMIDATE_CARD.description": "Apply {Weak} Weak Weak to ALL enemies.",
+  "APP1-INTIMIDATE_CARD.upgradeDescription": "Apply {Weak} Weak Weak to ALL enemies.",
+
+  "APP1-BANE_CARD.title": "Bane",
+  "APP1-BANE_CARD.description": "Deal {Damage} damage.If the enemy has Icon Poison Poison, deal {Damage} damage again.",
+  "APP1-BANE_CARD.upgradeDescription": "Deal {Damage} damage.If the enemy has Icon Poison Poison, deal {Damage} damage again.",
+
+  "APP1-FLYING_KNEE_CARD.title": "Flying Knee",
+  "APP1-FLYING_KNEE_CARD.description": "Deal {Damage} damage. Gain {Energy} Energy next turn.",
+  "APP1-FLYING_KNEE_CARD.upgradeDescription": "Deal {Damage} damage. Gain {Energy} Energy next turn.",
+
+  "APP1-QUICK_SLASH_CARD.title": "Quick Slash",
+  "APP1-QUICK_SLASH_CARD.description": "Deal {Damage} damage. Draw {Cards} card.",
+  "APP1-QUICK_SLASH_CARD.upgradeDescription": "Deal {Damage} damage. Draw {Cards} card.",
+
+  "APP1-ALL_OUT_ATTACK_CARD.title": "All-Out Attack",
+  "APP1-ALL_OUT_ATTACK_CARD.description": "Deal {Damage} damage to ALL enemies. Discard a random card.",
+  "APP1-ALL_OUT_ATTACK_CARD.upgradeDescription": "Deal {Damage} damage to ALL enemies. Discard a random card.",
+
+  "APP1-ENDLESS_AGONY_CARD.title": "Endless Agony",
+  "APP1-ENDLESS_AGONY_CARD.description": "Deal {Damage} damage. Whenever you draw this card, add a copy of it to your hand.",
+  "APP1-ENDLESS_AGONY_CARD.upgradeDescription": "Deal {Damage} damage. Whenever you draw this card, add a copy of it to your hand.",
+
+  "APP1-HEEL_HOOK_CARD.title": "Heel Hook",
+  "APP1-HEEL_HOOK_CARD.description": "Deal {Damage} damage. If the target is Weak, gain {Energy} Energy and draw {Cards} card.",
+  "APP1-HEEL_HOOK_CARD.upgradeDescription": "Deal {Damage} damage. If the target is Weak, gain {Energy} Energy and draw {Cards} card.",
+
+  "APP1-MASTERFUL_STAB_CARD.title": "Masterful Stab",
+  "APP1-MASTERFUL_STAB_CARD.description": "Deal {Damage} damage. Costs 1 more for each time you lose HP this combat.",
+  "APP1-MASTERFUL_STAB_CARD.upgradeDescription": "Deal {Damage} damage. Costs 1 more for each time you lose HP this combat.",
+
+  "APP1-DIE_DIE_DIE_CARD.title": "Die Die Die",
+  "APP1-DIE_DIE_DIE_CARD.description": "Deal {Damage} damage to ALL enemies.",
+  "APP1-DIE_DIE_DIE_CARD.upgradeDescription": "Deal {Damage} damage to ALL enemies.",
+
+  "APP1-GLASS_KNIFE_CARD.title": "Glass Knife",
+  "APP1-GLASS_KNIFE_CARD.description": "Deal {Damage} damage twice. Whenever you play this card, it deals 2 less damage this combat.",
+  "APP1-GLASS_KNIFE_CARD.upgradeDescription": "Deal {Damage} damage twice. Whenever you play this card, it deals 2 less damage this combat.",
+
+  "APP1-CATALYST_CARD.title": "Catalyst",
+  "APP1-CATALYST_CARD.description": "Multiply the target's Poison by {Multiplier}.",
+  "APP1-CATALYST_CARD.upgradeDescription": "Multiply the target's Poison by {Multiplier}.",
+
+  "APP1-ALCHEMIZE_CARD.title": "Alchemize",
+  "APP1-ALCHEMIZE_CARD.description": "Obtain a random potion.",
+  "APP1-ALCHEMIZE_CARD.upgradeDescription": "Obtain a random potion.",
+
+  "APP1-CORPSE_EXPLOSION_CARD.title": "Corpse Explosion",
+  "APP1-CORPSE_EXPLOSION_CARD.description": "Apply {Poison} Poison. Apply Corpse Explosion.",
+  "APP1-CORPSE_EXPLOSION_CARD.upgradeDescription": "Apply {Poison} Poison. Apply Corpse Explosion.",
+
+  "APP1-DOPPELGANGER_CARD.title": "Doppelganger",
+  "APP1-DOPPELGANGER_CARD.description": "Next turn, draw X{IfUpgraded:show:+1} cards and gain X{IfUpgraded:show:+1} Energy.",
+  "APP1-DOPPELGANGER_CARD.upgradeDescription": "Next turn, draw X{IfUpgraded:show:+1} cards and gain X{IfUpgraded:show:+1} Energy.",
+
+  "APP1-METALLICIZE_CARD.title": "Metallicize",
+  "APP1-METALLICIZE_CARD.description": "Gain {Metallicize} Metallicize.",
+  "APP1-METALLICIZE_CARD.upgradeDescription": "Gain {Metallicize} Metallicize.",
+
+  "APP1-FISSION_CARD.title": "Fission",
+  "APP1-FISSION_CARD.description": "Evoke ALL orbs{IfUpgraded:show: twice}. Gain 1 Energy and draw 1 card for each orb.",
+  "APP1-FISSION_CARD.upgradeDescription": "Evoke ALL orbs{IfUpgraded:show: twice}. Gain 1 Energy and draw 1 card for each orb.",
+
+  "APP1-BLIZZARD_CARD.title": "Blizzard",
+  "APP1-BLIZZARD_CARD.description": "Deal damage equal to {Multiplier} times the number of Frost orbs Channeled this combat.",
+  "APP1-BLIZZARD_CARD.upgradeDescription": "Deal damage equal to {Multiplier} times the number of Frost orbs Channeled this combat.",
+
+  "APP1-MAGNETISM_CARD.title": "Magnetism",
+  "APP1-MAGNETISM_CARD.description": "At the start of your turn, add a random Colorless card to your hand.",
+  "APP1-MAGNETISM_CARD.upgradeDescription": "At the start of your turn, add a random Colorless card to your hand."
+}

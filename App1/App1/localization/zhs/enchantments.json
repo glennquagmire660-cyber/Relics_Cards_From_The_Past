@@ -1,0 +1,12 @@
+﻿{
+    "BOTTLED_ENCHANTMENT.title": "瓶装",
+    "BOTTLED_ENCHANTMENT.description": "这张牌获得固有和保留，并且无法从你的牌组中移除。",
+    "BOTTLED_ENCHANTMENT.extraCardText": "固有。保留。",
+    "BOTTLED_ENCHANTMENT.flavor": "封在瓶里。",
+
+    "APP1-BOTTLED_ENCHANTMENT.title": "瓶装",
+    "APP1-BOTTLED_ENCHANTMENT.description": "这张牌获得固有和保留，并且无法从你的牌组中移除。",
+    "APP1-BOTTLED_ENCHANTMENT.extraCardText": "固有。保留。", 
+    "APP1-BOTTLED_ENCHANTMENT.flavor": "封在瓶里。"
+    
+}

@@ -1,0 +1,19 @@
+{
+    "APP1.mod_title": "Relics&CardsFromThePast",
+    "APP1-BOSS_RELICS.title": "Boss Relics",
+    "APP1-BOSS_RELIC_CHOICE_MODE.title": "Boss Relic Mode",
+    "APP1-BOSS_RELIC_CHOICE_MODE.hover.desc": "On: the first two Act bosses drop three relics and you pick one. Off: a single relic drops.",
+
+    "APP1-CARDS.title": "Card Settings",
+    "APP1-ENABLE_CUSTOM_CARDS.title": "Enable Custom Cards",
+    "APP1-ENABLE_CUSTOM_CARDS.hover.desc": "When checked, mod cards in the Cards folder appear in rewards, shops, and the card library. When unchecked, those cards no longer appear.",
+
+    "APP1-DISABLE_VANILLA_CARDS.title": "Remove Vanilla Cards",
+    "APP1-DISABLE_VANILLA_CARDS.hover.desc": "When enabled, some vanilla cards are removed from the game.",
+
+    "APP1-CARD_MULTIPLAYER_BALANCE.title": "Card Multiplayer Balance",
+    "APP1-CARD_MULTIPLAYER_BALANCE.hover.desc": "When enabled, some cards from this mod are reworked.",
+
+    "APP1-SKIP_NON_NEOW_ANCIENTS.title": "Skip Act 2/3 Ancient Rewards",
+    "APP1-SKIP_NON_NEOW_ANCIENTS.hover.desc": "When enabled, Ancients after Neow only offer Continue and do not grant relics."
+}

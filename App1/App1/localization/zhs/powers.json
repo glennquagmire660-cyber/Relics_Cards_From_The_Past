@@ -1,0 +1,33 @@
+﻿{
+  "APP1-EVOLVE_POWER.title": "进化",
+  "APP1-EVOLVE_POWER.description": "每当你抽到状态牌或诅咒，抽1张牌。",
+  "APP1-EVOLVE_POWER.smartDescription": "每当你抽到状态牌或诅咒，抽1张牌。",
+
+  "APP1-FIRE_BREATHING_POWER.title": "火焰吐息",
+  "APP1-FIRE_BREATHING_POWER.description": "每当你抽到状态牌或诅咒，对所有敌人造成伤害。",
+  "APP1-FIRE_BREATHING_POWER.smartDescription": "每当你抽到状态牌或诅咒，对所有敌人造成伤害。",
+  
+  "APP1-SELF_REPAIR_POWER.title": "自我修复",
+  "APP1-SELF_REPAIR_POWER.description": "战斗结束时回复生命。",
+  "APP1-SELF_REPAIR_POWER.smartDescription": "战斗结束时回复{Amount}点生命。",
+  
+  "APP1-BRUTALITY_POWER.title": "残暴",
+  "APP1-BRUTALITY_POWER.description": "在你的回合开始时，失去{Amount}点生命，抽{Amount}张牌。",
+  "APP1-BRUTALITY_POWER.smartDescription": "在你的回合开始时，失去[blue]{Amount}[/blue]点生命，抽[blue]{Amount}[/blue]张牌。",
+  
+  "APP1-TERROR_POWER.title": "恐怖",
+  "APP1-TERROR_POWER.description": "在回合开始时，获得1层易伤。",
+  "APP1-TERROR_POWER.smartDescription": "在回合开始时，获得[blue]1[/blue]层易伤。",
+
+  "APP1-CORPSE_EXPLOSION_POWER.title": "尸爆",
+  "APP1-CORPSE_EXPLOSION_POWER.description": "死亡时，对所有敌人造成等同于该单位最大生命值的伤害。",
+  "APP1-CORPSE_EXPLOSION_POWER.smartDescription": "死亡时，对所有敌人造成等同于该单位最大生命值的伤害。",
+
+  "APP1-METALLICIZE_POWER.title": "金属化",
+  "APP1-METALLICIZE_POWER.description": "回合结束时，获得{Amount}点格挡。",
+  "APP1-METALLICIZE_POWER.smartDescription": "回合结束时，获得{Amount}点格挡。",
+
+  "APP1-MAGNETISM_POWER.title": "磁力",
+  "APP1-MAGNETISM_POWER.description": "每回合开始时，获得{Amount}张随机无色牌。",
+  "APP1-MAGNETISM_POWER.smartDescription": "每回合开始时，获得{Amount}张随机无色牌。"
+}
